@@ -1,4 +1,4 @@
-#Raw and processed data (too large / not reproducible to commit)
+#raw and processed data (too large, or licensed like PlanetScope)
 data/raw/*
 data/processed/*
 data/training/*
@@ -6,22 +6,23 @@ data/training/*
 !data/processed/.gitkeep
 !data/training/.gitkeep
 
+#small public file needed for the study area map (Natural Earth)
+!data/raw/vectors/
+data/raw/vectors/*
+!data/raw/vectors/ne_greece_region.gpkg
+
+#trained models (~100 MB each)
 models/
 
-#Outputs (regenerate from code, don't commit)
-results/figures/*
-results/maps/*
+#prediction rasters (large, can be made again with the notebooks)
 results/predictions/*
 results/evaluation/*
 !results/**/.gitkeep
 
-
-#Jupyter checkpoints
+#Jupyter and Python
 .ipynb_checkpoints/
-
-#Python cache
 __pycache__/
 *.pyc
 
-#OS/editor cruft
+#Mac
 .DS_Store

@@ -1,4 +1,16 @@
+#Mac and Python
 .DS_Store
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+#private notes and editor settings
+CLAUDE.md
+.vscode/
+*.code-workspace
+
+#QGIS project (points to data files that are not in the repository)
+*.qgz
+
+#local backup
+_backup_notebooks_before_cleanup/
