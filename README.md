@@ -23,13 +23,18 @@ Two U-Net models (ResNet-34 encoder, `geoai` package) were compared: one trained
 - `project/environment.yml`: conda environment
 
 ## How to run
-Run the notebooks in this order (the Sentinel-2 split uses the test squares from notebook 02):
-1. `01_sentinel_worldcover.ipynb`, sections 1–4
-2. `02_planet_handlabels.ipynb`
-3. `01_sentinel_worldcover.ipynb`, sections 5–10
-4. `03_results.ipynb`
-5. `04_compare_sentinel_planet.ipynb`
-
+1. **Create the environment** (needs conda or miniconda): conda env create -f project/environment.yml
+2. **Activate it:** conda activate sds320
+3. **Add the data** that cannot be downloaded automatically (see `project/data/README.md`):
+   - PlanetScope images → `project/data/raw/raster/`
+   - Natura 2000 GeoPackage → `project/data/raw/vectors/`
+   - Inside Airbnb listings → `project/data/raw/airbnb/`
+4. **Run the notebooks** in `project/notebooks/` in this order (the Sentinel-2 split uses the test squares from notebook 02):
+   1. `01_sentinel_worldcover.ipynb`, sections 1–4
+   2. `02_planet_handlabels.ipynb`
+   3. `01_sentinel_worldcover.ipynb`, sections 5–10
+   4. `03_results.ipynb`
+   5. `04_compare_sentinel_planet.ipynb`
 ## Results
 - Building area grew from about 120 ha to 152 ha (+26 %) (`new_builtup_2017_2026_clean.png`).
 - Natura 2000 covers about a quarter of the land but only about 1 % of the building area.
