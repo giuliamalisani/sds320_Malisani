@@ -23,12 +23,9 @@ Two U-Net models (ResNet-34 encoder, `geoai` package) were compared: one trained
 - `project/environment.yml`: conda environment
 
 ## How to run
-1. **Create the environment** (needs conda or miniconda): conda env create -f project/environment.yml
+1. **Create the environment:** conda env create -f project/environment.yml
 2. **Activate it:** conda activate sds320
-3. **Add the data** that cannot be downloaded automatically (see `project/data/README.md`):
-   - PlanetScope images → `project/data/raw/raster/`
-   - Natura 2000 GeoPackage → `project/data/raw/vectors/`
-   - Inside Airbnb listings → `project/data/raw/airbnb/`
+3. **Add the data** that cannot be downloaded automatically (see `project/data/README.md`).
 4. **Run the notebooks** in `project/notebooks/` in this order (the Sentinel-2 split uses the test squares from notebook 02):
    1. `01_sentinel_worldcover.ipynb`, sections 1–4
    2. `02_planet_handlabels.ipynb`
@@ -44,10 +41,8 @@ Two U-Net models (ResNet-34 encoder, `geoai` package) were compared: one trained
 ## Limitations
 - The two models differ in both resolution and labels, so their performance gap cannot be attributed to resolution alone.
 - Both models were evaluated pixel by pixel against hand-drawn outlines, which are themselves uncertain at 3 m.
-- The PlanetScope model misses part of the building area, so absolute areas are likely too low, but the estimated change is reliable.
 - The link with Airbnb is a correlation, not a cause, and Airbnb covers only part of tourism.
 - Only building footprints were mapped; new floors, extensions and swimming pools are not captured.
-- PlanetScope images cannot be shared, so the PlanetScope part can only be rerun with own Planet access.
 
 ## AI use
 Claude (Anthropic) helped adapt the course example code to my project, assisting my transition from R to Python and debugging code. All code and results were checked and revised by me.
