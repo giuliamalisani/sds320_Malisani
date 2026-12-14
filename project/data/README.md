@@ -1,7 +1,5 @@
 # Data
 
-Raw and processed data are not in the repository, except for the hand-drawn labels. All data were processed in UTM zone 35N (EPSG:32635).
-
 | Dataset | Provider / access | Date | Format | Licence / sharing |
 |---|---|---|---|---|
 | PlanetScope surface reflectance (harmonised to Sentinel-2) | Planet Education and Research Program | 23 Mar 2017, 7 Apr 2026 | GeoTIFF, 3 m | not shareable |
