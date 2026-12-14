@@ -5,12 +5,9 @@ __pycache__/
 .ipynb_checkpoints/
 
 #private notes and editor settings
-CLAUDE.md
 .vscode/
 *.code-workspace
 
-#QGIS project (points to data files that are not in the repository)
+#QGIS project
 *.qgz
 
-#local backup
-_backup_notebooks_before_cleanup/
