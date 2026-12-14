@@ -1,4 +1,4 @@
-#raw and processed data (too large, or licensed like PlanetScope)
+#raw and processed data
 data/raw/*
 data/processed/*
 data/training/*
@@ -6,15 +6,15 @@ data/training/*
 !data/processed/.gitkeep
 !data/training/.gitkeep
 
-#small public file needed for the study area map (Natural Earth)
+#small public file
 !data/raw/vectors/
 data/raw/vectors/*
 !data/raw/vectors/ne_greece_region.gpkg
 
-#trained models (~100 MB each)
+#trained models
 models/
 
-#prediction rasters (large, can be made again with the notebooks)
+#prediction rasters
 results/predictions/*
 results/evaluation/*
 !results/**/.gitkeep
