@@ -1,6 +1,6 @@
 # Building for tourism? Mapping new buildings on Sifnos
 
-SDS320 Spatial Data Analytics, ETH Zürich, Fall 2026 — Giulia Malisani
+SDS320 Spatial Data Analytics, Fall 2026 — Giulia Malisani
 
 ## Summary
 This project maps buildings on Sifnos (Greece) in 2017 and 2026 with deep learning semantic segmentation, and relates the change to Natura 2000 protected areas and to Airbnb listings as a proxy for tourism.
