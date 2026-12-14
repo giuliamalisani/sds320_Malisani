@@ -10,5 +10,3 @@
 | Hand-drawn building outlines | own (`labels/buildings.gpkg`) | 2017, 2026 | GeoPackage | shared in this repository |
 
 Manual steps: download the PlanetScope images into `raw/raster/`, Natura 2000 into `raw/vectors/` and the Airbnb file into `raw/airbnb/`. Everything else is created by the notebooks.
-
-Labels: layer `buildings_2026` has 405 outlines in 17 squares of 600 m; layer `buildings_2017` has 78 outlines in the 4 test squares.
